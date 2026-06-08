@@ -1,0 +1,16 @@
+{% extends 'base.html'%}
+{% load static%}
+{%block style%}
+<link rel="stylesheet" type="text/css" href="{% static 'post/home.css' %}">
+{%endblock style%}
+{%block title%}Home page{%endblock title%}    
+
+    {%block body%}
+    <div class="d-flex justify-content-evenly">
+    {%for post in posts%}
+        {% include 'post/carddetails.html'%}
+        
+    {%endfor%}
+    </div>
+    {%endblock body%}
+
